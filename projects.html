@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Rona Mae</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-b from-pink-50 to-purple-50 text-gray-800" id="page">
+  <nav class="max-w-5xl mx-auto p-6 flex items-center justify-between">
+    <a href="index.html" class="text-2xl font-semibold text-purple-700">Rona Mae</a>
+    <div class="hidden md:flex items-center space-x-6">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link active">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <button id="themeToggle" class="px-3 py-1 rounded-lg ring-1 ring-purple-200">🌙</button>
+    </div>
+        <div class="md:hidden">
+      <button id="burger" class="p-2 rounded-lg ring-1 ring-purple-200">☰</button>
+    </div>
+  </nav>
+
+  
+  <div id="mobileMenu" class="hidden md:hidden bg-white/70 dark:bg-gray-800/80 p-4">
+    <a href="index.html" class="block py-2 nav-link">Home</a>
+    <a href="about.html" class="block py-2 nav-link">About</a>
+    <a href="projects.html" class="block py-2 nav-link">Projects</a>
+    <a href="contact.html" class="block py-2 nav-link">Contact</a>
+  </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-6 py-8">
+    <h1 class="text-3xl font-extrabold text-purple-800 fade-in">Projects</h1>
+    <p class="text-gray-700 mt-2 fade-in">Below are three small sample projects — replace the images and descriptions when ready.</p>
+
+    <section class="mt-8 grid md:grid-cols-3 gap-6">
+      
+      <article class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:scale-105 transition fade-in">
+        <img src="project1.jpg" alt="Project 1" class="w-full h-44 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-purple-700"> Blackedlisted Motorcycle Shop Management System  with Point of Sale (POS)</h3>
+          <p class="text-sm text-gray-600 mt-2">A capstone project.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <a href="#" class="text-sm px-3 py-1 rounded bg-pink-100 text-pink-700">Live</a>
+            <a href="#" class="text-sm px-3 py-1 rounded border">Code</a>
+          </div>
+        </div>
+      </article>
+
+    
+      <article class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:scale-105 transition fade-in">
+        <img src="project2.png" alt="Project 2" class="w-full h-44 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-purple-700">Simple Portfolio project</h3>
+          <p class="text-sm text-gray-600 mt-2">A simple portfolio website.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <a href="#" class="text-sm px-3 py-1 rounded bg-pink-100 text-pink-700">Live</a>
+            <a href="#" class="text-sm px-3 py-1 rounded border">Code</a>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:scale-105 transition fade-in">
+        <img src="project3.png" alt="Project 3" class="w-full h-44 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-purple-700">Documentation</h3>
+          <p class="text-sm text-gray-600 mt-2">Documentation of our capstone project.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <a href="#" class="text-sm px-3 py-1 rounded bg-pink-100 text-pink-700">Live</a>
+            <a href="#" class="text-sm px-3 py-1 rounded border">Code</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="mt-12 text-center text-sm text-gray-600">© <span id="year3"></span> Rona Mae Dwl Rosario</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

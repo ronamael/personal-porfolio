@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Rona Mae</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-b from-pink-50 to-purple-50 text-gray-800" id="page">
+  <nav class="max-w-5xl mx-auto p-6 flex items-center justify-between">
+    <a href="index.html" class="text-2xl font-semibold text-purple-700">Rona Mae</a>
+    <div class="hidden md:flex items-center space-x-6">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <button id="themeToggle" class="px-3 py-1 rounded-lg ring-1 ring-purple-200">🌙</button>
+    </div>
+       <div class="md:hidden">
+      <button id="burger" class="p-2 rounded-lg ring-1 ring-purple-200">☰</button>
+    </div>
+  </nav>
+
+  
+  <div id="mobileMenu" class="hidden md:hidden bg-white/70 dark:bg-gray-800/80 p-4">
+    <a href="index.html" class="block py-2 nav-link">Home</a>
+    <a href="about.html" class="block py-2 nav-link">About</a>
+    <a href="projects.html" class="block py-2 nav-link">Projects</a>
+    <a href="contact.html" class="block py-2 nav-link">Contact</a>
+  </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-6 py-8">
+    <section class="grid md:grid-cols-3 gap-8 items-start">
+      <div class="md:col-span-1 fade-in">
+        <div class="w-full rounded-2xl overflow-hidden shadow-lg">
+          <img src="profile.jpg" alt="Rona Mae profile" class="w-full h-80 object-cover">
+        </div>
+      </div>
+
+      <div class="md:col-span-2 space-y-4 fade-in">
+        <h1 class="text-3xl font-extrabold text-purple-800">About Me</h1>
+        <p class="text-gray-700">Hi! I'm Rona Mae — a beginner front-end developer. I enjoy making simple and clean user interfaces and learning new web development skills. I practice by building small projects using HTML, Tailwind CSS, and JavaScript.</p>
+
+        <h2 class="mt-4 font-semibold text-purple-700">Education</h2>
+        <p class="text-gray-700">Currently a 3rd year student studying Information Technology at ZPPSU.</p>
+
+        <h2 class="mt-4 font-semibold text-purple-700">Interests</h2>
+        <p class="text-gray-700">Design, animation, responsive layouts, and improving accessibility.</p>
+
+        <div class="mt-6">
+          <a href="projects.html" class="px-4 py-2 rounded-md bg-gradient-to-r from-pink-300 to-purple-300 text-white font-semibold">See my projects</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-16 text-center text-sm text-gray-600">© <span id="year2"></span> Rona Mae Del Rosario</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
